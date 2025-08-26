@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Knowledge Base — Template | Neel Somani</title>
+  <meta name="description" content="Informational one-page template — fast, accessible, SEO-friendly. Built by Neel Somani." />
+  <meta property="og:title" content="Knowledge Base — Template | Neel Somani" />
+  <meta property="og:description" content="Informational one-page template — fast, accessible, SEO-friendly." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>⚡</text></svg>">
+
+  <!-- Tailwind Play CDN (single file starter-friendly) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cyanf: '#06b6d4',
+            darkbg: '#0b0f13'
+          },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Small bespoke styles to keep the one-file neat */
+    html { scroll-behavior: smooth; }
+    .glass { background: linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); backdrop-filter: blur(6px); }
+    /* Focus ring consistency */
+    :focus { outline: none; box-shadow: 0 0 0 3px rgba(6,182,212,0.18); }
+  </style>
+</head>
+<body class="bg-darkbg text-white antialiased leading-relaxed">
+  <header class="w-full fixed top-0 left-0 z-40">
+    <nav class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between glass">
+      <a href="#hero" class="flex items-center gap-3 text-white font-semibold">
+        <div class="w-9 h-9 flex items-center justify-center rounded bg-gradient-to-br from-cyanf/80 to-white/10">NS</div>
+        <span class="hidden sm:inline">Neel's KB Template</span>
+      </a>
+      <div class="space-x-4">
+        <a href="#hero" class="text-sm hover:text-cyanf">Home</a>
+        <a href="#about" class="text-sm hover:text-cyanf">About</a>
+        <a href="#services" class="text-sm hover:text-cyanf">Services</a>
+        <a href="#faq" class="text-sm hover:text-cyanf">FAQ</a>
+        <a href="#contact" class="text-sm px-3 py-1 rounded-md bg-cyanf/10 hover:bg-cyanf/20">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pt-20">
+    <!-- HERO -->
+    <section id="hero" class="min-h-[70vh] flex items-center">
+      <div class="max-w-5xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">Knowledge Base Template<br><span class="text-cyanf">Organize information. Reduce support tickets.</span></h1>
+          <p class="mt-4 text-gray-300">A clean, fast, accessible one-page knowledge base — perfect as a client-ready template. Responsive, SEO ready, and shipping with analytics hooks.</p>
+          <div class="mt-6 flex gap-3">
+            <a href="#contact" class="inline-block px-5 py-3 rounded-md bg-cyanf text-black font-semibold shadow-sm">Get Template</a>
+            <a href="#services" class="inline-block px-5 py-3 rounded-md border border-gray-700 text-sm hover:text-cyanf">See Features</a>
+          </div>
+          <ul class="mt-6 text-xs text-gray-400 space-y-1">
+            <li>• Fast load, responsive, accessible</li>
+            <li>• Built-in SEO & meta, analytics-ready</li>
+            <li>• Watermark embedded in footer</li>
+          </ul>
+        </div>
+        <div class="w-full flex justify-center">
+          <!-- Lightweight SVG illustration placeholder -->
+          <svg aria-hidden="true" width="360" height="240" viewBox="0 0 360 240" fill="none" xmlns="http://www.w3.org/2000/svg" class="max-w-full rounded-md shadow-lg">
+            <rect width="360" height="240" rx="12" fill="#071018" />
+            <g transform="translate(28,28)">
+              <rect width="304" height="184" rx="8" fill="#051018" stroke="#08363e" />
+              <rect x="12" y="14" width="140" height="14" rx="4" fill="#08363e" />
+              <rect x="12" y="36" width="260" height="12" rx="4" fill="#06282b" />
+              <rect x="12" y="60" width="260" height="14" rx="4" fill="#06282b" />
+              <circle cx="254" cy="32" r="20" fill="#052c2f" />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="border-t border-gray-800">
+      <div class="max-w-5xl mx-auto px-6 py-12">
+        <h2 class="text-2xl font-bold">About this Template</h2>
+        <p class="mt-3 text-gray-300">Designed as a lightweight knowledge base starter: clear categorization, searchable snippets, and an FAQ-first mindset. Ideal for clients who want low maintenance and fast results.</p>
+        <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-4 glass rounded-md">
+            <h3 class="font-semibold">Purpose</h3>
+            <p class="text-sm text-gray-300 mt-2">Reduce support load by surfacing common questions and guides.</p>
+          </div>
+          <div class="p-4 glass rounded-md">
+            <h3 class="font-semibold">Audience</h3>
+            <p class="text-sm text-gray-300 mt-2">General public / end-users with clear, scannable content.</p>
+          </div>
+          <div class="p-4 glass rounded-md">
+            <h3 class="font-semibold">Tech</h3>
+            <p class="text-sm text-gray-300 mt-2">Plain HTML + Tailwind (single file), no server required.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES / FEATURES -->
+    <section id="services">
+      <div class="max-w-5xl mx-auto px-6 py-12">
+        <h2 class="text-2xl font-bold">Features</h2>
+        <p class="mt-3 text-gray-300">Everything a starter knowledge base needs — trimmed for performance.</p>
+        <div class="mt-6 grid gap-6 grid-cols-1 sm:grid-cols-2">
+          <div class="p-5 bg-white/3 rounded-md">
+            <h4 class="font-semibold text-white">Searchable Snippets</h4>
+            <p class="text-gray-300 text-sm mt-2">Small, categorized answers that users can scan quickly.</p>
+          </div>
+          <div class="p-5 bg-white/3 rounded-md">
+            <h4 class="font-semibold text-white">FAQ Preview</h4>
+            <p class="text-gray-300 text-sm mt-2">Common questions surfaced near the top to reduce friction.</p>
+          </div>
+          <div class="p-5 bg-white/3 rounded-md">
+            <h4 class="font-semibold text-white">Contact & Feedback</h4>
+            <p class="text-gray-300 text-sm mt-2">Simple email form for follow-ups and feedback collection.</p>
+          </div>
+          <div class="p-5 bg-white/3 rounded-md">
+            <h4 class="font-semibold text-white">Optimized Delivery</h4>
+            <p class="text-gray-300 text-sm mt-2">Images in modern formats, lazy-loading, and minified assets.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS (short) -->
+    <section id="testimonials" class="border-t border-gray-800">
+      <div class="max-w-5xl mx-auto px-6 py-10">
+        <h2 class="text-2xl font-bold">What clients say (sample)</h2>
+        <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+          <blockquote class="p-4 bg-white/3 rounded-md">“Saved us hours of support time with clear, searchable docs.”<cite class="block mt-2 text-sm text-gray-400">— Product Manager, Acme Co.</cite></blockquote>
+          <blockquote class="p-4 bg-white/3 rounded-md">“Clean, fast, and exactly what our customers needed.”<cite class="block mt-2 text-sm text-gray-400">— Founder, BrightApps</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="max-w-5xl mx-auto px-6 py-12">
+        <h2 class="text-2xl font-bold">FAQ</h2>
+        <div class="mt-6 space-y-3">
+          <details class="bg-white/3 p-3 rounded-md" aria-expanded="false">
+            <summary class="font-semibold cursor-pointer">How do I update the content?</summary>
+            <p class="mt-2 text-gray-300 text-sm">Edit the HTML file or connect a CMS (Premium option) for in-place editing.</p>
+          </details>
+          <details class="bg-white/3 p-3 rounded-md" aria-expanded="false">
+            <summary class="font-semibold cursor-pointer">Does this support search?</summary>
+            <p class="mt-2 text-gray-300 text-sm">Starter includes a simple client-side filtering UI; Advanced search is a Premium upgrade.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="border-t border-gray-800">
+      <div class="max-w-5xl mx-auto px-6 py-12">
+        <h2 class="text-2xl font-bold">Contact</h2>
+        <p class="mt-2 text-gray-300">Use the form to request the template or ask for customizations.</p>
+        <form id="contactForm" class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4" onsubmit="return handleSubmit(event)" novalidate>
+          <label class="sr-only">Name<input class="w-full p-3 rounded-md bg-transparent border border-gray-700" name="name" required aria-label="Name"></label>
+          <label class="sr-only">Email<input type="email" class="w-full p-3 rounded-md bg-transparent border border-gray-700" name="email" required aria-label="Email"></label>
+          <textarea name="message" rows="4" class="sm:col-span-2 p-3 rounded-md bg-transparent border border-gray-700" placeholder="Message" required aria-label="Message"></textarea>
+          <button type="submit" class="sm:col-span-2 px-6 py-3 rounded-md bg-cyanf text-black font-semibold">Send</button>
+        </form>
+        <p class="mt-4 text-xs text-gray-500">This form uses a mailto fallback (opens the user's email client) — replace with your preferred endpoint or service for server-based handling.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-gray-800">
+    <div class="max-w-5xl mx-auto px-6 py-6 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-400">
+      <div>© <span id="year"></span> Neel Somani — Knowledge Base Template</div>
+      <div class="mt-2 sm:mt-0">Created by: Neel Somani • Email: neelsomani00@gmail.com</div>
+    </div>
+  </footer>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple client-side form handler using mailto fallback
+    function handleSubmit(e){
+      e.preventDefault();
+      const f = e.target;
+      const name = encodeURIComponent((f.name && f.name.value) || '');
+      const email = encodeURIComponent((f.email && f.email.value) || 'no-reply');
+      const msg = encodeURIComponent((f.message && f.message.value) || '');
+      const subject = encodeURIComponent('Template request from ' + (name || email));
+      const body = encodeURIComponent('Name: ' + name + '%0D%0AEmail: ' + email + '%0D%0A%0D%0A' + msg);
+      // open mail client
+      window.location.href = `mailto:neelsomani00@gmail.com?subject=${subject}&body=${body}`;
+      return false;
+    }
+
+    // Accessibility helpers: ensure <details> keyboard usage
+    document.querySelectorAll('details').forEach(d=>{
+      d.addEventListener('keydown', (ev)=>{
+        if(ev.key === 'Enter' || ev.key === ' '){ ev.preventDefault(); d.open = !d.open; }
+      });
+    });
+
+    // Lightweight analytics hook placeholder - replace with actual snippet if desired
+    window.__NEEL_ANALYTICS__ = { enabled: true };
+  </script>
+</body>
+</html>
